@@ -2,6 +2,8 @@
 
 Five data analysis projects as interactive tools that run in the browser, hosted as a static site on GitHub Pages.
 
+<https://khabibullaevmurodilla.github.io/data-analyst-projects>
+
 | Page | Live feed | Original analysis, now interactive |
 |---|---|---|
 | A/B test | none (your data) | Cleaning (mismatched pages, repeat visitors), z-test, simulation, logistic regression with optional adjustment, traffic-split check, sample-size plan. Load your own CSV. |
